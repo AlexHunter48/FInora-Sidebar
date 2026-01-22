@@ -1,0 +1,181 @@
+:root {
+ 
+ --background-color:#f8fafc;
+
+ --primary-color :#0046FF;
+
+ --secondary-color:#6B7280;
+
+ ---tertiary-color : rgb(0, 0, 140);
+
+ --text-color :#0f172a;
+
+ 
+
+
+}
+
+
+*{
+ padding: 0;  
+ margin: 0;
+ box-sizing: border-box;
+}
+
+body {
+    font-family:"Inter", sans-serif;
+      background-color: whitesmoke;
+}
+
+.sidebar{
+ padding: 0 15px;
+ background-color: white;
+ width: 72px;
+ height: 100vh;
+ transition: width 0.25s ease;
+ position: absolute;
+
+}
+.toggle{
+    opacity: 0;
+    color: var(---tertiary-color);
+    transition: opacity 0.15s,;
+}
+.sidebar nav{
+    display: flex;
+   
+}
+.sidebar span,
+.home-link{
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+
+.sidebar:hover{
+    width: 260px;
+}
+.sidebar:hover .brand-name{
+    margin-bottom: 30px;
+}
+.sidebar:hover .brandlogo{
+    display: none;
+}
+.sidebar:hover .toggle{
+    opacity: 1;
+}
+#pin:checked ~ .sidebar .brand-name .toggle{
+    opacity: 1;
+}
+#pin:checked ~ .sidebar .brand-name{
+    margin-bottom: 30px;
+}
+.sidebar:hover span{
+    opacity: 1;
+}
+.sidebar:hover .home-link{
+    opacity: 1;
+}
+#pin:checked ~ .sidebar
+ {
+
+    width: 260px;
+
+    
+}
+
+
+#pin:checked ~ .sidebar span{
+    opacity: 1;
+}
+#pin:checked ~ .sidebar .brandlogo{
+    display: none;
+}
+#pin:checked ~ .sidebar .home-link{
+    opacity: 1;
+}
+
+.brand-name {
+margin-bottom: 10px;
+
+
+
+
+}
+.brandlogo{
+  position: relative;
+  right: 7px;;
+    margin-top: 20px; 
+    top: 20px; 
+ 
+
+}
+.brand-name a{
+ letter-spacing: 1px;
+}
+
+ul{
+    display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+
+
+
+.brand-name .home-link {
+   text-decoration: none;
+    color: var(---tertiary-color);
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.brand-name span{
+    font-size: 2.5rem;
+    font-weight: 200;
+}
+
+
+.sidebar-links {
+    width: 100%;
+    list-style: none;  
+}
+
+.sidebar-links i {
+    margin-right: 12px;
+    text-align: center;
+    width: 20px;
+
+}
+
+
+
+
+ .sidebar-links a {
+ height: 44px;
+ display: flex;
+ align-items:center;
+ justify-content: flex-start;
+ text-decoration: none;
+ padding:5px;
+ width: 100%;
+transition: background-color 0.3s ease;
+}
+.sidebar-links a:hover{
+  background-color: var(---tertiary-color);
+color: white;
+border-radius: 6px;
+ transform: translateX(3px);
+ padding: 12px 16px;
+ width: 100%;
+}
+
+
+.sidebar-links a.active {
+  background-color: var(--tertiary-color);
+  color:var(--secondary-color);
+  font-weight: 600;
+}
+.sidebar-links a:hover{
+    background-color:  var(---tertiary-color);
+    color: white;
+}
